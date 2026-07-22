@@ -5,3 +5,4 @@
    - รู้เเพ้ รู้ชนะ รู้มือ
 
    - <img width="150" height="150" alt="724221443_18030402644812837_1284025317939097563_n" src="https://github.com/user-attachments/assets/5f59aa2e-627b-498a-8297-a916ab55726d" />
+
